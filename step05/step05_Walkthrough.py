@@ -1,4 +1,26 @@
-def double(num):
-    return num * 2
+def calc_total(price, quantity):
+    """
+    put docstring here
+    """
+    return price * quantity
 
-print(double(4) + double(10))
+def main():
+    """
+    Purpose: run the program
+    Parameters: none
+    Returns: none
+    """
+    # Input
+    price = float(input("Price: "))
+    quantity = int(input("Quantity: "))
+
+    # Processing
+    total = calc_total(price, quantity)
+
+    # Output
+    print(f"Total: ${total:.2f}")
+
+# Start the program
+if __name__ == "__main__":
+    main()
+

@@ -3,16 +3,20 @@
 # Program: Password Checker
 # Description: Keeps asking for the password until the user types "python123".
 
-# Constants
+# Constants:
 
 PASSWORD = "python123"
 
-# Input
+# Input:
 
 password = str(input("Enter the password: "))
+
+# Check:
 
 while password != PASSWORD:
     print("Try again!")
     password = str(input("Enter the password: "))
+
+# Output: 
 
 print("Access granted!")

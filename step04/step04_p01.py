@@ -3,9 +3,11 @@
 # Program: For Loop Counter
 # Description: Use a for loop to print the numbers 1 through 10, one per line.
 
+# Variables:
+
 num = 0 
 
-# Output
+# Processing / Output:
 
 for num in range(1, 11):
     print(num)

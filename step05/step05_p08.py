@@ -14,7 +14,7 @@ def print_line(symbol, length):
 # Variables:
     bar = ""
 
-# Processing
+# Processing:
     for i in range(length):
         bar = bar + f"{symbol}"
     print(f"{bar}")

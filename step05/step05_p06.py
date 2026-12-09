@@ -21,6 +21,8 @@ def letter_grade(score):
     else:
         return "F"
 
+# Input: 
 score = int(input("Score: "))
 
+# Output:
 print(f"Letter grade: {letter_grade(score)}")

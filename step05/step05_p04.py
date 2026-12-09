@@ -18,5 +18,6 @@ a = int(input("Score 1: "))
 b = int(input("Score 2: "))
 c = int(input("Score 3: "))
 
+# Output:
 print(f"Average: {average_of_three(a, b, c):.1f}")
 

@@ -12,8 +12,10 @@ def is_even(number):
     """
     return number % 2 == 0
 
+# Input:
 num = int(input("Number: "))
 
+# Output:
 if is_even(num) == True:
     print(f"{num} is even.")
 else:

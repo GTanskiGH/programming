@@ -1,5 +1,5 @@
 # Name: Grant Tanski
-# Date: 2026-12-1
+# Date: 2026-12-10
 # Program: First, last, and how many
 # Description: A list of five states are created. prints the first, last, and how many there are
 

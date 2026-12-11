@@ -1,5 +1,5 @@
 # Name: Grant Tanski
-# Date: 2026-12-1
+# Date: 2026-12-10
 # Program: Print a list
 # Description: Use a for loop to print each item on its own line
 

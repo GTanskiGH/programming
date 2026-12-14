@@ -9,4 +9,4 @@ for player in range(3):
     player = str(input("Player name: "))
     team.append(player)
 
-print(f"Team: {team}")
+print("Team: " + ", ".join(team))
